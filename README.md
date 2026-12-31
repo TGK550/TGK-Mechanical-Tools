@@ -36,14 +36,14 @@ Blender should select `Slider` and `Stop` at **frame 9**. The same two parts int
 
 To try another example, change `DEFAULT_CASE` near the top of `generate.py` and run the script again. Each run creates a separate scene.
 
-| Panel | What to check | Try it with |
-| --- | --- | --- |
-| Interference | Distinguish overlapping bounds, contact and intersecting mesh surfaces. | `gears`, `fasteners` |
-| Animation | Find affected frames, invalid transforms and jumps in position, rotation or scale. | `collision`, `piston` |
-| Clearance | Compare estimated gaps in millimetres with a minimum you set. | `bearing`, `clean` |
-| Assembly | Trace parents, origins, constraints and missing references. | `arm` |
-| Geometry | Inspect duplicate vertices, open edges, degenerate faces, winding and scale. | `defects` |
-| Reports | Save the last completed inspection as JSON, CSV or standalone HTML. | Any example |
+| Example | What to try |
+| --- | --- |
+| `gears`<br>`fasteners` | **Interference** · Distinguish overlapping bounds, contact and intersecting mesh surfaces. |
+| `collision`<br>`piston` | **Animation** · Find affected frames, invalid transforms and jumps in position, rotation or scale. |
+| `bearing`<br>`clean` | **Clearance** · Compare estimated gaps in millimetres with a minimum you set. |
+| `arm` | **Assembly** · Trace parents, origins, constraints and missing references. |
+| `defects` | **Geometry** · Inspect duplicate vertices, open edges, degenerate faces, winding and scale. |
+| Any | **Reports** · Save the last completed inspection as JSON, CSV or standalone HTML. |
 
 **Change one requirement.** In `clean`, the estimated gap is **250 mm**. Set **Minimum gap** to 300 mm and choose **Measure gaps**. The scan flags `LOW_CLEARANCE`. Repeat at 200 mm and the warning clears without moving either part.
 

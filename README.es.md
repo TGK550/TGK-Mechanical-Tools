@@ -36,14 +36,14 @@ Blender debe seleccionar `Slider` y `Stop` en el **fotograma 9**. Las dos piezas
 
 Para probar otro ejemplo, cambia `DEFAULT_CASE` al principio de `generate.py` y vuelve a ejecutar el script. Cada ejecución crea una escena independiente.
 
-| Panel | Qué puedes revisar | Ejemplos |
-| --- | --- | --- |
-| Interferencias | Distingue coincidencias de cajas envolventes, contactos y cruces de superficies. | `gears`, `fasteners` |
-| Animación | Localiza fotogramas afectados, transformaciones inválidas y saltos de posición, rotación o escala. | `collision`, `piston` |
-| Holgura | Compara separaciones estimadas en milímetros con el mínimo que definas. | `bearing`, `clean` |
-| Ensamblaje | Revisa jerarquías, orígenes, restricciones y referencias faltantes. | `arm` |
-| Geometría | Detecta vértices duplicados, bordes abiertos, caras degeneradas, orientación inconsistente y problemas de escala. | `defects` |
-| Informes | Guarda la última inspección completa en JSON, CSV o HTML autónomo. | Cualquier ejemplo |
+| Ejemplo | Qué puedes probar |
+| --- | --- |
+| `gears`<br>`fasteners` | **Interferencias** · Distingue el traslape de cajas envolventes, el contacto y el cruce de superficies. |
+| `collision`<br>`piston` | **Animación** · Localiza fotogramas afectados, transformaciones inválidas y saltos de posición, rotación o escala. |
+| `bearing`<br>`clean` | **Holgura** · Compara separaciones estimadas en milímetros con el mínimo que definas. |
+| `arm` | **Ensamblaje** · Revisa jerarquías, orígenes, restricciones y referencias faltantes. |
+| `defects` | **Geometría** · Detecta vértices duplicados, bordes abiertos, caras degeneradas, orientación inconsistente y problemas de escala. |
+| Cualquiera | **Informes** · Guarda la última inspección completa en JSON, CSV o HTML autónomo. |
 
 **Cambia un requisito.** En `clean`, la separación estimada es de **250 mm**. Fija la **Holgura mínima** en 300 mm y pulsa **Medir holguras**. Aparece la advertencia `LOW_CLEARANCE`. Repite la prueba con 200 mm y la advertencia desaparece sin mover las piezas.
 

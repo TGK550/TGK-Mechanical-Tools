@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" role="img" aria-labelledby="title desc">
+  <title id="title">TGK Mechanical Tools</title>
+  <desc id="desc">Two gauge jaws measure a hexagonal part. TGK Studios Open Source Division.</desc>
+  <rect width="960" height="216" rx="18" fill="#0b2038"/>
+  <g transform="translate(120 108)">
+    <path d="M0 -51 44 -25.5V25.5L0 51 -44 25.5V-25.5Z" fill="#ff7b25"/>
+    <circle r="24" fill="#253343"/>
+    <circle r="16" fill="#0b2038" stroke="#ffad74" stroke-width="2"/>
+    <path d="M-35 -74H-66V23L-53 37 M35 74H66V-23L53 -37" stroke="#f5f8fb" stroke-width="10" stroke-linecap="square" fill="none"/>
+    <path d="M-66 -50H-79 M-66 -33H-74 M-66 -16H-79 M66 50H79 M66 33H74 M66 16H79" stroke="#85a5bd" stroke-width="4"/>
+  </g>
+  <path d="M238 42V174" stroke="#45617b" stroke-width="1.5"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="281" y="76" fill="#b1c6d9" font-size="20" font-weight="bold" letter-spacing="4">TGK STUDIOS <tspan fill="#ff7b25">/</tspan> OPEN SOURCE DIVISION</text>
+    <text x="278" y="149" fill="white" font-size="62" font-weight="bold" letter-spacing="-2">TGK Mechanical Tools</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 456" role="img" aria-labelledby="title desc">
+  <title id="title">Slider crossing at frame nine</title>
+  <desc id="desc">Plan view of the collision fixture. The orange slider overlaps the blue stop in frames nine through thirteen. Hatched material is common to both projected footprints.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="8" height="8" fill="#fce1b7"/>
+      <rect width="3" height="8" fill="#223349"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" x="10" y="30">
+      <path d="M0 40V0H40" fill="none" stroke="#1c354e" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="456" rx="20" fill="#0a1b2f"/>
+  <rect x="60" y="94" width="980" height="260" fill="url(#grid)"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" fill="#f5f9ff">
+    <path d="M61 37V66" stroke="#ff832f" stroke-width="6"/>
+    <text x="80" y="61" font-size="27" font-weight="bold">Slider and stop</text>
+    <text x="1040" y="58" font-size="16" letter-spacing="2" text-anchor="end" fill="#aec6e1">PLAN VIEW   /   FRAME 09</text>
+    <path d="M60 86H1040 M60 361H1040" stroke="#34506e"/>
+    <g fill="#33465b" stroke="#71869d" stroke-width="1.5">
+      <rect x="100" y="304" width="900" height="20" rx="2"/>
+      <rect x="100" y="136" width="900" height="20" rx="2"/>
+    </g>
+    <path d="M100 230H1000" stroke="#71869d" stroke-dasharray="12 5 2 5"/>
+    <rect x="410" y="180" width="120" height="100" fill="#fa7e25" stroke="#ffad71" stroke-width="2"/>
+    <rect x="505" y="192.5" width="90" height="75" fill="#2269ab" stroke="#6bb7fc" stroke-width="2"/>
+    <rect x="505" y="192.5" width="25" height="75" fill="url(#hatch)"/>
+    <path d="M190 218H370 L360 208 M370 218L360 228" fill="none" stroke="#ff832f" stroke-width="3"/>
+    <text x="190" y="204" font-size="18" fill="#ffad71">Slider travel</text>
+    <path d="M609 214H680" stroke="#6bb7fc" stroke-width="2"/>
+    <text x="694" y="220" font-size="18" fill="#9bd3ff">Fixed stop</text>
+    <text x="60" y="403" font-size="14" fill="#aec6e1">FRAME</text>
+    <g text-anchor="middle" font-size="15">
+    <rect x="135" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="150" y="422" fill="#c9d7e7">01</text>
+    <rect x="175" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="190" y="422" fill="#c9d7e7">02</text>
+    <rect x="215" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="230" y="422" fill="#c9d7e7">03</text>
+    <rect x="255" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="270" y="422" fill="#c9d7e7">04</text>
+    <rect x="295" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="310" y="422" fill="#c9d7e7">05</text>
+    <rect x="335" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="350" y="422" fill="#c9d7e7">06</text>
+    <rect x="375" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="390" y="422" fill="#c9d7e7">07</text>
+    <rect x="415" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="430" y="422" fill="#c9d7e7">08</text>
+    <rect x="455" y="389" width="30" height="8" rx="2" fill="#ff832f"/>
+    <text x="470" y="422" fill="#ffad71">09</text>
+    <rect x="495" y="389" width="30" height="8" rx="2" fill="#ff832f"/>
+    <text x="510" y="422" fill="#ffad71">10</text>
+    <rect x="535" y="389" width="30" height="8" rx="2" fill="#ff832f"/>
+    <text x="550" y="422" fill="#ffad71">11</text>
+    <rect x="575" y="389" width="30" height="8" rx="2" fill="#ff832f"/>
+    <text x="590" y="422" fill="#ffad71">12</text>
+    <rect x="615" y="389" width="30" height="8" rx="2" fill="#ff832f"/>
+    <text x="630" y="422" fill="#ffad71">13</text>
+    <rect x="655" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="670" y="422" fill="#c9d7e7">14</text>
+    <rect x="695" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="710" y="422" fill="#c9d7e7">15</text>
+    <rect x="735" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="750" y="422" fill="#c9d7e7">16</text>
+    <rect x="775" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="790" y="422" fill="#c9d7e7">17</text>
+    <rect x="815" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="830" y="422" fill="#c9d7e7">18</text>
+    <rect x="855" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="870" y="422" fill="#c9d7e7">19</text>
+    <rect x="895" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="910" y="422" fill="#c9d7e7">20</text>
+    <rect x="935" y="389" width="30" height="8" rx="2" fill="#657993"/>
+    <text x="950" y="422" fill="#c9d7e7">21</text>
+    </g>
+    <path d="M463 380H477L470 387Z" fill="#ffffff"/>
+  </g>
+</svg>

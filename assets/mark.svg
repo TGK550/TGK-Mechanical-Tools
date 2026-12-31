@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-108 -108 216 216" role="img" aria-label="TGK Mechanical Tools">
+  <rect x="-108" y="-108" width="216" height="216" rx="32" fill="#0b2038"/>
+  <path d="M0 -51 44 -25.5V25.5L0 51 -44 25.5V-25.5Z" fill="#ff7b25"/>
+  <circle r="24" fill="#253343"/>
+  <circle r="16" fill="#0b2038" stroke="#ffad74" stroke-width="2"/>
+  <path d="M-35 -74H-66V23L-53 37 M35 74H66V-23L53 -37" stroke="white" stroke-width="10" fill="none"/>
+  <path d="M-66 -50H-79 M-66 -33H-74 M-66 -16H-79 M66 50H79 M66 33H74 M66 16H79" stroke="#85a5bd" stroke-width="4"/>
+</svg>

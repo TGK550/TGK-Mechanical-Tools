@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+id = "tgk_mechanical_tools"
+version = "1.0.0"
+name = "TGK Mechanical Tools"
+tagline = "Inspect mechanical assemblies, surface gaps and animated motion"
+maintainer = "TGK Studios"
+type = "add-on"
+website = "https://github.com/TGK550/TGK-Mechanical-Tools"
+tags = ["3D View", "Animation", "Mesh"]
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Save inspection reports at a location you choose"
+
+[build]
+paths_exclude_pattern = [
+  "/.*", "/assets/", "/dist/", "/docs/", "/examples/", "/scripts/", "/tests/",
+  "/*.md", "__pycache__/", "*.pyc", "*.blend*", "*.zip",
+]
